@@ -10,6 +10,10 @@
    for(i=1;i<y;i++){
     if(y%i==0)
     cpty+=i;
+ }if(cptx==y&&cpty==x){
+    printf("%d %d sont amicaux ",x,y);
+ } else {
+    printf("%d %d ne sont pas amicaux ",x,y);
  }
 
  return 0;
